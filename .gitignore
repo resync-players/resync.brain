@@ -1,0 +1,98 @@
+# Secrets — NUNCA commitar
+.env
+.env.*
+!.env.example
+*.local
+secrets/
+**/*.secret
+**/*.key
+**/id_ed25519*
+**/id_rsa*
+**/*.pem
+**/credentials*
+**/cookies*
+**/totp*
+
+# Binários compilados
+*.dll
+*.exe
+*.pdb
+*.obj
+*.lib
+*.exp
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+
+# Build outputs
+build/
+dist/
+out/
+bin/
+obj/
+Release/
+Debug/
+x64/
+Win32/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# TypeScript
+*.tsbuildinfo
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+.idea/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.vscode/
+*.swp
+*.swo
+*~
+
+# Capturas sensíveis
+*.har
+capturas/
+*.mp4
+*.mov
+
+# Game copies
+game-copies/
+leaks/
+labs-externos/
+
+# Temporários
+*.tmp
+*.bak
+*.orig
+_tmp/
+tmp/
+
+# Prisma generated (sensitive if committed)
+prisma/migrations/
+prisma/dev.db*
+
+# Coolify / deploy
+.coolify/
+*.deploy.yml.local
